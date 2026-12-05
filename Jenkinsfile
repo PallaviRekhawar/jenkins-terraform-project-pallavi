@@ -6,7 +6,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/pournima2006/jenkins-terraform-project.git'
+                    url: 'https://github.com/PallaviRekhawar/jenkins-terraform-project-pallavi.git'
             }
         }
 
